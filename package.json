@@ -2,7 +2,7 @@
   "name": "mini-crm",
   "version": "1.0.0",
   "private": true,
-  "engines": { "node": ">=20" },
+  "engines": { "node": "22.x" },
   "scripts": { "start": "node server.js" },
   "dependencies": { "better-sqlite3": "^11.3.0", "express": "^4.19.2" }
 }
