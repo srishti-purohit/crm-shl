@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini CRM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Lead tracker</p>
+        <h1>Mini CRM</h1>
+        <p class="sub">Every enquiry, one clear place.</p>
+      </div>
+      <button id="addBtn" class="btn light">+ Add lead</button>
+    </header>
+
+    <section class="stats">
+      <div class="card"><span>Total leads</span><strong id="sTotal">0</strong></div>
+      <div class="card"><span>New</span><strong id="sNew">0</strong></div>
+      <div class="card"><span>Converted</span><strong id="sConv">0</strong></div>
+    </section>
+
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="Search by name or email" />
+      <select id="filter">
+        <option value="">All statuses</option>
+        <option>New</option><option>Contacted</option><option>Converted</option>
+      </select>
+    </section>
+
+    <div id="message"></div>
+    <ul id="list" class="list"></ul>
+  </main>
+
+  <div id="overlay" class="overlay hidden">
+    <form id="form" class="modal" novalidate>
+      <h2 id="formTitle">Add lead</h2>
+      <input type="hidden" id="id" />
+      <label>Name <input id="name" /></label>
+      <label>Email <input id="email" type="email" /></label>
+      <label>Phone <input id="phone" type="tel" /></label>
+      <label>Business name <input id="business" /></label>
+      <label>Status
+        <select id="status"><option>New</option><option>Contacted</option><option>Converted</option></select>
+      </label>
+      <div id="formError" class="error"></div>
+      <div class="row">
+        <button type="button" id="cancelBtn" class="btn">Cancel</button>
+        <button type="submit" class="btn primary">Save</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
